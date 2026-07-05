@@ -1,0 +1,17 @@
+# Compiled binaries
+phylogenetic-tree-cpp
+fitch
+phylo_tree
+me
+*.out
+*.o
+*.dSYM/
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Bootstrap output files
+bootstrap_tree_*.txt
+bootstrap_sequences.fasta

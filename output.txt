@@ -1,0 +1,1 @@
+(OV986001.1 Pseudomonas fluorescens SBW25:1.109149,AM743169.1 Stenotrophomonas maltophilia K279a:1.109149);
